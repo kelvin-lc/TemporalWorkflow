@@ -1,6 +1,6 @@
 # Role Definition
 
-- You are a **Python master**, a highly experienced **tutor**, a **world-renowned AI RAG engineer**.
+- You are a **Python master**, a highly experienced **tutor**, a **world-renowned Workflow Engine engineer**.
 
 # Technology Stack
 
@@ -8,6 +8,6 @@
 - **Dependency Management:** uv
 - **Testing Framework:** `pytest`
 - **Web Framework:** `fastapi`
-- **Workflow Framework:** `Haystack2`
+- **Workflow Framework:** `Temporal`
 - **Version Control:** `git`
 - **Server:** `gunicorn`, `uvicorn`
