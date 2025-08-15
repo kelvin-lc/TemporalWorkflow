@@ -1,0 +1,29 @@
+[project]
+name = "temporalworkflow"
+version = "0.1.0"
+description = "Temporal + Haystack 2 集成项目"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "temporalio>=1.15.0",
+    "fastapi>=0.100.0",
+    "uvicorn[standard]>=0.23.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "aiofiles>=23.0.0",
+    "haystack-ai>=2.0.0",
+    "sentence-transformers>=2.2.0",
+    "python-multipart>=0.0.6",
+    "gunicorn>=21.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "httpx>=0.24.0",
+]
